@@ -67,13 +67,17 @@ Batocera is itself based on Linux. Its data partition (SHARE) normally uses ext4
 
 1. Download `batocera_to_img.py`.
 2. Plug in your Batocera drive (and your Ventoy drive, if you want to save straight onto it).
-3. Run it:
+3. Run it, in either of these ways:
 
-   ```
-   python3 batocera_to_img.py
-   ```
+   - **From a terminal**, in the folder you downloaded it to. Nothing needs setting up first:
 
-   It opens in your web browser. For the text version, add `--terminal`.
+     ```
+     python3 batocera_to_img.py
+     ```
+
+   - **By double-clicking it**, on desktops that run scripts this way (such as KDE Plasma on CachyOS). Make it executable once first: right-click it, choose **Properties**, then **Permissions**, and tick **Is executable** (the wording varies). Or run `chmod +x batocera_to_img.py`. Your file manager may ask whether to run the file or open it as text: choose **Run** or **Execute**.
+
+   It opens in your web browser, and asks for your password in a normal system prompt when it needs it. For the text version, run `python3 batocera_to_img.py --terminal`. Once it's open, **Add to app menu** puts it in your applications menu, so next time it's one click away.
 
 4. Follow the steps: choose your drive, pick systems and games, check the free space, and build.
 5. Copy the `.img` onto your Ventoy drive (if you didn't save it there), unplug the original Batocera drive, and boot.
